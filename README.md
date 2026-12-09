@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # Hi, I'm Nyasha Taranhike 👋
 
 **Full-Stack & Mobile Software Engineer** | `React Native` • `TypeScript` • `Node.js` • `PostgreSQL`
