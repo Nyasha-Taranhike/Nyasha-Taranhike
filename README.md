@@ -27,6 +27,4 @@ Product-minded software engineer with a strong computer science foundation from 
 ### 📫 Connect
 * **LinkedIn:** www.linkedin.com/in/nyasha-taranhike
 * **Portfolio:** *(Deploying live on Vercel soon)*
-
-
 -->
